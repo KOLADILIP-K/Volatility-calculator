@@ -1,0 +1,5 @@
+{
+  "source": "dataset.csv",
+  "valid_input_rows": 999353,
+  "atr_period": 14
+}
