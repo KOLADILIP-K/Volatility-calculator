@@ -2,9 +2,10 @@
 
 This calculator accepts a valid CSV, TXT, XLS, XLSX, or XLSM OHLC/OHLCV dataset and generates Daily, Weekly, and Monthly volatility metrics without changing the code for a particular index.
 
-## Dashboard (recommended)
 
-Start the upload dashboard:
+## Dashboard preview
+
+![OHLC Volatility Dashboard](screenshots/dashboard.png)
 
 ```powershell
 streamlit run dashboard.py
@@ -40,6 +41,10 @@ The source bars are grouped into trading-observed calendar periods: Daily (`1D`)
 - `volatility_summary.csv` - required summary table: average range, average path traced, latest ATR, and bar count for each timeframe.
 - `daily_metrics.csv`, `weekly_metrics.csv`, `monthly_metrics.csv` - individual period calculations, including range, path traced, true range, and ATR.
 - `run_metadata.json` - source, valid input-row count, and ATR lookback used.
+
+## Output preview
+
+![Volatility calculation output](screenshots/Output.png)
 
 ## Assumptions
 
